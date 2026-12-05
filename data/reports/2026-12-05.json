@@ -1,0 +1,66 @@
+{
+  "changes": [
+    {
+      "fields": [
+        {
+          "after": "Superseded",
+          "before": "Recorded",
+          "field": "registrationStatus"
+        },
+        {
+          "after": "2026-12-04T13:32:35.756125+00:00",
+          "before": "2026-03-05T13:16:14.436686+00:00",
+          "field": "system.modifiedAt"
+        }
+      ],
+      "id": "094acd5a-6a4b-4848-9c23-f535093da047",
+      "kind": "changed",
+      "title": "Grossratswahlen im Kanton Bern"
+    },
+    {
+      "fields": [
+        {
+          "after": "Superseded",
+          "before": "Recorded",
+          "field": "registrationStatus"
+        },
+        {
+          "after": "2026-12-04T13:32:56.913207+00:00",
+          "before": "2025-10-20T14:43:59.926872+00:00",
+          "field": "system.modifiedAt"
+        }
+      ],
+      "id": "93a2c7af-0d7e-4307-a816-c814102ff8b7",
+      "kind": "changed",
+      "title": "Regierungsratswahlen im Kanton Bern"
+    },
+    {
+      "fields": [
+        {
+          "after": "Superseded",
+          "before": "Recorded",
+          "field": "registrationStatus"
+        },
+        {
+          "after": "2026-12-04T13:33:08.409107+00:00",
+          "before": "2025-11-19T15:20:44.350186+00:00",
+          "field": "system.modifiedAt"
+        }
+      ],
+      "id": "ffb1c939-ced2-494e-965f-8a036d2f82c9",
+      "kind": "changed",
+      "title": "Wahlen Bernjurassischer Rat"
+    }
+  ],
+  "comparedWith": "2026-12-04",
+  "count": 29,
+  "date": "2026-12-05",
+  "initial": false,
+  "previousCount": 29,
+  "publisher": "CH_KT_BERN",
+  "summary": {
+    "changed": 3,
+    "new": 0,
+    "removed": 0
+  }
+}
