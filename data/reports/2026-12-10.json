@@ -1,0 +1,21 @@
+{
+  "changes": [
+    {
+      "fields": [],
+      "id": "86d441a2-3a67-4c2c-aa44-4079de4b0f14",
+      "kind": "new",
+      "title": "Finanzstatistik der Gemeinden des Kantons Bern (FINSTA)"
+    }
+  ],
+  "comparedWith": "2026-12-09",
+  "count": 30,
+  "date": "2026-12-10",
+  "initial": false,
+  "previousCount": 29,
+  "publisher": "CH_KT_BERN",
+  "summary": {
+    "changed": 0,
+    "new": 1,
+    "removed": 0
+  }
+}
