@@ -1,7 +1,19 @@
 {
-  "latest": "2026-12-12",
+  "latest": "2026-12-13",
   "publisher": "CH_KT_BERN",
   "reports": [
+    {
+      "comparedWith": "2026-12-12",
+      "count": 30,
+      "date": "2026-12-13",
+      "file": "2026-12-13.json",
+      "initial": false,
+      "summary": {
+        "changed": 0,
+        "new": 0,
+        "removed": 0
+      }
+    },
     {
       "comparedWith": "2026-12-11",
       "count": 30,
